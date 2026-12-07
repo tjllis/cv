@@ -18,7 +18,7 @@ export const stack = [
   { label: "QA", items: ["Playwright", "Vitest"] },
   {
     label: "Languages",
-    items: ["JavaScript (ES6+)", "TypeScript", "Python", "C", "C++"],
+    items: ["JavaScript (ES6+)", "TypeScript"],
   },
 ];
 
